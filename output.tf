@@ -1,5 +1,6 @@
 output "client_key" {
-  value = kind_cluster.this.client_key
+  value     = kind_cluster.this.client_key
+  sensitive = true
 }
 
 output "ca" {
@@ -12,4 +13,8 @@ output "crt" {
 
 output "endpoint" {
   value = kind_cluster.this.endpoint
+}
+
+output "kubeconfig_path" {
+  value = kind_cluster.this.kubeconfig_path
 }
